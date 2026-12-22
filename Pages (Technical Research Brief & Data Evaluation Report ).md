@@ -1,4 +1,3 @@
-[technical-research-brief-data-evaluation-report.md](https://github.com/user-attachments/files/36730669/technical-research-brief-data-evaluation-report.md)
 # Technical Research Brief & Data Evaluation Report
 
 **Biological and psychological effects of illness, social connection, and contact: a mixed-methods study of laboratory cultures, Black women teachers, student data, and literary evidence**
@@ -7,21 +6,12 @@
 | :--- | :--- |
 | **Report ID** | `[RB-2026-001]` |
 | **Version** | `1.0 (draft framework)` |
-| **Principal investigator** | `[Your Name, credentials]` |
-| **Institution or affiliation** | `[Name]` |
+| **Principal investigator** | `[Juanita Forehand, B.S` |
+| **Institution or affiliation** | `Florida State University` |
 | **Date** | `[Date]` |
 | **Ethics status** | IRB / ethics approval: `[number and date]` · Biosafety approval: `[number and date]` |
 | **Data status** | `[Raw data held in secure location: path or system]` |
-
-> **Read this first: how to use this document**
->
-> * This is a structured framework with placeholders in `[brackets]`. It contains no findings, because raw data have not been evaluated here. Fill every bracket with your own results, and delete any section you did not conduct.
-> * **Do not publish human-participant or student data.** Report aggregate results only, and remove anything that could identify a teacher, a student, a school, or a classroom.
-> * Verify every citation in **Section 13** before relying on it. They are starting points drafted with AI assistance and may contain errors.
-> * Findings from petri dishes cannot be generalized directly to human health. **Section 3** explains how to frame the connection honestly.
-
 ---
-
 ## 1. Executive summary
 
 * **Question.** `[One sentence: what you set out to learn.]`
@@ -354,9 +344,5 @@ research-brief/
   .gitignore           # excludes /raw-data and /private
 ```
 
-Add `raw-data/` and `private/` to `.gitignore` and keep them outside the repository:
-
-```gitignore
-raw-data/
-private/
 ```
+This the same template I used for my research and data collaboration for school when doing technical work. Generated with the help of Ai, but not the doing of Ai. 
