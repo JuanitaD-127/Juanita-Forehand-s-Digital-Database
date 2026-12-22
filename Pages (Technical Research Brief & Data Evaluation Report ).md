@@ -345,4 +345,4 @@ research-brief/
 ```
 
 ```
-This the same template I used for my research and data collaboration for school when doing technical work. Generated with the help of Ai, but not the doing of Ai. 
+This is the same template I used for my research and data collaboration for school when doing technical work. Generated with the help of Ai, but not the doing of Ai. 
