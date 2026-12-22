@@ -39,7 +39,7 @@ strict deadlines.
 ## FEATURED PORTFOLIO SAMPLES
 *(Click any project below to view the full deliverable, design rationale, and technical documentation)*
 
-* **[Standard Operating Procedure (SOP) & Technical User Guide](Pages) Interactive Micro-Learning Module & Instructional Design Document).md))** — *Demonstrates: Technical Writing, Message Design, Visual Hierarchy, and Workflow Optimization*
+* **[Standard Operating Procedure (SOP) & Technical User Guide](Pages)https://github.com/JuanitaD-127/Juanita-Forehand-s-Digital-Database/blob/main/Pages%20(Interactive%20Micro-Learning%20Module%20&%20Instructional%20Design%20Document).md))** — *Demonstrates: Technical Writing, Message Design, Visual Hierarchy, and Workflow Optimization*
 * **[Interactive Micro-Learning Module & Instructional Design Document](training-module.html)** — *Demonstrates: ADDIE Framework, Needs/Task Analysis, Aligned Assessments, and Section 508 Accessibility*
 * **[Technical Research Brief & Data Evaluation Report](technical-brief.html)** — *Demonstrates: Quantitative Trend Analysis, SME Data Synthesis, and Executive Decision Support*
 
